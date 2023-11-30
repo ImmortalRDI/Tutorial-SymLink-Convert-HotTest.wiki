@@ -1,8 +1,7 @@
-# Sub-step tutorials
+Various sub steps of the tutorial are further explained in this Appendix.
 
 ## How to find the Baldur's Gate 3 game data folder
 
-# How to find the Data folder for Baldur's Gate 3
 1. Open [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
 2. Click `Go` on the menu bar, and then click `Open game folder` (or press `Ctrl+2`).
 
@@ -28,7 +27,6 @@
 
 ## How to open the CMD Prompt
 
-# What is CMD? Doesn't it need vowels?
 The Command Prompt, or CMD Prompt, is simply a Window that allows direct execution of files without using a Graphics User Interface (GUI). We use it frequently throughout this tutorial. Here are the steps for accessing the CMD prompt.
 
 1. Open your CMD prompt by pressing the `Windows` key and typing `Cmd` into the search bar that appears at the bottom of the screen.
