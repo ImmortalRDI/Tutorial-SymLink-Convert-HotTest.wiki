@@ -20,6 +20,6 @@
 
 ![The address bar in the Baldur's Gate 3 window has been highlighted and is ready for copying.](https://i.ibb.co/V9YsXwY/address-bar-2.jpg)
 
-## [Return to tutorial](https://github.com/ImmortalRDI/Tutorial-SymLink-Convert-HotTest/wiki/3.-Symlink)
+## [Return to tutorial](https://github.com/ImmortalRDI/Tutorial-SymLink-Convert-HotTest/assets/11540457/a555d00e-d3e1-42f1-a328-e954a17de3b3)
 
 
