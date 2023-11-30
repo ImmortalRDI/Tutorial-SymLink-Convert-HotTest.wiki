@@ -11,4 +11,6 @@
 5. Left click the address bar. This is the address to your game's Data directory. You can copy it for use below by pressing `Ctrl+C`.
 ![The address bar in the Baldur's Gate 3 window has been highlighted and is ready for copying.](https://i.ibb.co/V9YsXwY/address-bar-2.jpg)
 
+## [Return to tutorial](https://github.com/ImmortalRDI/Tutorial-SymLink-Convert-HotTest/wiki/3.-Symlink)
+
 
