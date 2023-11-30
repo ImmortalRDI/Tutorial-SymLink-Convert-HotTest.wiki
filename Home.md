@@ -1,1 +1,1 @@
-Welcome to the Tutorial for Symlinking & File Converting for hot-testing your mods in [Baldur's Gate 3](https://baldursgate3.game/) by [Larian Studios](https://larian.com/).
+Welcome to the tutorial for Symlinking & Mass File Conversion for hot-testing your mods in [Baldur's Gate 3](https://baldursgate3.game/) by [Larian Studios](https://larian.com/). Let's make some magic!
