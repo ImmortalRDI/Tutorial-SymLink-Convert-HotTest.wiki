@@ -1,1 +1,0 @@
-**Hot-testing** is the process of updating mod data while the game is still running. This allows authors to test and debug minor changes in real-time without restarting the game.
