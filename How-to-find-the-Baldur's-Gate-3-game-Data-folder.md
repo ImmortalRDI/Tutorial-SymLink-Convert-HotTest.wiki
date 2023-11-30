@@ -6,7 +6,7 @@
 
 ![Image of "Go" menu expanded with "Go to Game Folder" highlighted.](https://i.ibb.co/0qy8Kwd/game.jpg)
 
-3. This will open a Windows file folder. Click the words "Baldurs gate 3" in the address bar. This will place you in the Baldur's Gate 3 game folder.
+3. This will open a Windows file folder. Click the words "Baldurs gate 3" in the address bar **OR** click the up arrow directly to the left of the address bar. This will place you in the Baldur's Gate 3 game folder.
 
 ![Image of a Windows file folder open with the file address for Baldur's Gate 3 highlighted in the address bar.](https://i.ibb.co/BsZGKhc/file-folder.jpg)
 
