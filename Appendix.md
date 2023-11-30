@@ -1,4 +1,4 @@
-# Here are various sub-step tutorials for things used throughout this tutorial. They are collected here to keep the index clean.
+# Sub-step tutorials
 
 ## How to find the Baldur's Gate 3 game data folder
 
