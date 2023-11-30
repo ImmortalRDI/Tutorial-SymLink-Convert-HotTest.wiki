@@ -24,7 +24,7 @@
 
 ![The address bar in the Baldur's Gate 3 window has been highlighted and is ready for copying.](https://i.ibb.co/V9YsXwY/address-bar-2.jpg)
 
-### [Return to tutorial](https://github.com/ImmortalRDI/Tutorial-SymLink-Convert-HotTest/wiki/3.-Symlink#manual-method)
+**[Return to tutorial](https://github.com/ImmortalRDI/Tutorial-SymLink-Convert-HotTest/wiki/3.-Symlink#manual-method)**
 
 ## How to open the CMD Prompt
 
@@ -36,5 +36,5 @@ The Command Prompt, or CMD Prompt, is simply a Window that allows direct executi
 
 ![Image of Windows search bar opened with the Cmd application available](https://i.ibb.co/ZLvbTMd/cmd.jpg)
 
-### [Return to Tutorial](https://github.com/ImmortalRDI/Tutorial-SymLink-Convert-HotTest/wiki/3.-Symlink#manual-method)
+**[Return to Tutorial](https://github.com/ImmortalRDI/Tutorial-SymLink-Convert-HotTest/wiki/3.-Symlink#manual-method)**
 
