@@ -6,4 +6,4 @@ The Command Prompt, or CMD Prompt, is simply a Window that allows direct executi
 
 ![Image of Windows search bar opened with the Cmd application available](https://i.ibb.co/ZLvbTMd/cmd.jpg)
 
-## [Return to Tutorial]()
+## [Return to Tutorial](https://github.com/ImmortalRDI/Tutorial-SymLink-Convert-HotTest/wiki/3.-Symlink#manual-method)
